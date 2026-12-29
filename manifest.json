@@ -1,0 +1,27 @@
+{
+  "id": "org.familycatalogues.prototype",
+  "version": "0.1.0",
+  "name": "Family Catalogue Lab",
+  "description": "Metadata-only experimental catalogues. TV data via TVmaze (CC BY-SA).",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "family-favourites",
+      "name": "Family Favourites"
+    },
+    {
+      "type": "series",
+      "id": "ben10",
+      "name": "Ben 10 Series"
+    }
+  ]
+}
