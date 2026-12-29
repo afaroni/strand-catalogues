@@ -1,0 +1,44 @@
+{
+  "metas": [
+    {
+      "id": "tt0760437",
+      "type": "series",
+      "name": "Ben 10",
+      "poster": "https://images.metahub.space/poster/medium/tt0760437/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005"
+    },
+    {
+      "id": "tt1192169",
+      "type": "series",
+      "name": "Ben 10: Alien Force",
+      "poster": "https://images.metahub.space/poster/medium/tt1192169/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt1622696",
+      "type": "series",
+      "name": "Ben 10: Ultimate Alien",
+      "poster": "https://images.metahub.space/poster/medium/tt1622696/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt2293002",
+      "type": "series",
+      "name": "Ben 10: Omniverse",
+      "poster": "https://images.metahub.space/poster/medium/tt2293002/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt6148376",
+      "type": "series",
+      "name": "Ben 10",
+      "poster": "https://images.metahub.space/poster/medium/tt6148376/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    }
+  ]
+}
