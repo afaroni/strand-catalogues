@@ -1,0 +1,61 @@
+{
+  "favourites": [
+    {
+      "imdb": "tt7678620",
+      "name": "Bluey",
+      "year": "2018",
+      "tvmaze": 41821
+    },
+    {
+      "imdb": "tt10862280",
+      "name": "Spidey and His Amazing Friends",
+      "year": "2021",
+      "tvmaze": 43708
+    },
+    {
+      "imdb": "tt19872934",
+      "name": "SuperKitties",
+      "year": "2023",
+      "tvmaze": 65771
+    },
+    {
+      "imdb": "tt5797440",
+      "name": "Ghostforce",
+      "year": "2021",
+      "tvmaze": 58277
+    },
+    {
+      "imdb": "tt8147720",
+      "name": "Waffle the Wonder Dog",
+      "year": "2018",
+      "tvmaze": 34979
+    }
+  ],
+  "ben10": [
+    {
+      "imdb": "tt0760437",
+      "name": "Ben 10",
+      "year": "2005"
+    },
+    {
+      "imdb": "tt1192169",
+      "name": "Ben 10: Alien Force",
+      "year": "2008"
+    },
+    {
+      "imdb": "tt1622696",
+      "name": "Ben 10: Ultimate Alien",
+      "year": "2010"
+    },
+    {
+      "imdb": "tt2293002",
+      "name": "Ben 10: Omniverse",
+      "year": "2012"
+    },
+    {
+      "imdb": "tt6148376",
+      "name": "Ben 10",
+      "year": "2016"
+    }
+  ]
+}
