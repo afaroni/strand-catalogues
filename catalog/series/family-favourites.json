@@ -1,0 +1,79 @@
+{
+  "metas": [
+    {
+      "id": "tt7678620",
+      "type": "series",
+      "name": "Bluey",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/512/1281879.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/41821"
+        }
+      ]
+    },
+    {
+      "id": "tt10862280",
+      "type": "series",
+      "name": "Spidey and His Amazing Friends",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/513/1283968.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/43708"
+        }
+      ]
+    },
+    {
+      "id": "tt19872934",
+      "type": "series",
+      "name": "SuperKitties",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/435/1089109.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/65771"
+        }
+      ]
+    },
+    {
+      "id": "tt5797440",
+      "type": "series",
+      "name": "Ghostforce",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/368/920535.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/58277"
+        }
+      ]
+    },
+    {
+      "id": "tt8147720",
+      "type": "series",
+      "name": "Waffle the Wonder Dog",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/177/444054.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/34979"
+        }
+      ]
+    }
+  ]
+}
