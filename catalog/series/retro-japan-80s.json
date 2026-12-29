@@ -1,0 +1,125 @@
+{
+  "metas": [
+    {
+      "id": "tt0270761",
+      "type": "series",
+      "name": "Candy Candy",
+      "posterShape": "poster",
+      "poster": "https://images.metahub.space/poster/medium/tt0270761/img",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "tt10399630",
+      "type": "series",
+      "name": "Captain Tsubasa (Holly e Benji)",
+      "posterShape": "poster",
+      "poster": "https://images.metahub.space/poster/medium/tt10399630/img",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "tt0294007",
+      "type": "series",
+      "name": "Attacker You! (Mila e Shiro)",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/236/590049.jpg",
+      "releaseInfo": "1984-1985",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/45827/atakka-you"
+        }
+      ]
+    },
+    {
+      "id": "tt0131160",
+      "type": "series",
+      "name": "Cat's Eye (Occhi di gatto)",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/11/27795.jpg",
+      "releaseInfo": "1983-2023",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/1927/cats-eye"
+        }
+      ]
+    },
+    {
+      "id": "tt0288987",
+      "type": "series",
+      "name": "Magical Angel Creamy Mami",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/148/372042.jpg",
+      "releaseInfo": "1983-1984",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/19816/magical-angel-creamy-mami"
+        }
+      ]
+    },
+    {
+      "id": "tt0092386",
+      "type": "series",
+      "name": "Kimagure Orange Road (È quasi magia Johnny)",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/74/185225.jpg",
+      "releaseInfo": "1987-1988",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/20989/kimagure-orange-road"
+        }
+      ]
+    },
+    {
+      "id": "tt0161952",
+      "type": "series",
+      "name": "Saint Seiya (I Cavalieri dello zodiaco)",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/20/52044.jpg",
+      "releaseInfo": "1986-2011",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/4517/saint-seiya"
+        }
+      ]
+    },
+    {
+      "id": "tt0091211",
+      "type": "series",
+      "name": "Fist of the North Star (Ken il guerriero)",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/86/215309.jpg",
+      "releaseInfo": "1984-1988",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/23094/fist-of-the-north-star"
+        }
+      ]
+    },
+    {
+      "id": "tt0088509",
+      "type": "series",
+      "name": "Dragon Ball",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/436/1091415.jpg",
+      "releaseInfo": "1986-1989",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/2102/dragon-ball"
+        }
+      ]
+    }
+  ]
+}

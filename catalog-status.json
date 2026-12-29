@@ -1,9 +1,25 @@
 {
-  "last_success_utc": "2026-12-29T21:09:03.661505+00:00",
+  "version": "0.2.0",
+  "last_success_utc": "2026-12-29T22:38:38.162246+00:00",
+  "mode": "live TVmaze",
   "counts": {
-    "family-favourites": 5,
-    "ben10": 5
+    "family-favourites": 11,
+    "ben10": 5,
+    "dragon-ball-series": 7,
+    "ben10-movies": 5,
+    "spongebob-movies": 6,
+    "dragon-ball-movies": 24,
+    "retro-japan-80s": 9,
+    "retro-japan-90s": 9,
+    "retro-west-80s": 5,
+    "retro-west-90s": 4,
+    "family-coming-episodes": 7
   },
-  "source": "https://www.tvmaze.com/api",
-  "licence": "CC BY-SA"
+  "discovery_status": "live",
+  "movie_discovery_status": "Wikidata franchise links checked",
+  "sources": [
+    "https://www.tvmaze.com/api",
+    "https://query.wikidata.org/"
+  ],
+  "licence": "CC BY-SA for TVmaze data; CC0 for Wikidata facts"
 }

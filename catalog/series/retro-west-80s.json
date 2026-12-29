@@ -1,0 +1,65 @@
+{
+  "metas": [
+    {
+      "id": "tt0081933",
+      "type": "series",
+      "name": "The Smurfs (I Puffi)",
+      "posterShape": "poster",
+      "poster": "https://images.metahub.space/poster/medium/tt0081933/img",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "tt0092345",
+      "type": "series",
+      "name": "DuckTales",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/62/156739.jpg",
+      "releaseInfo": "1987-1990",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/4295/ducktales"
+        }
+      ]
+    },
+    {
+      "id": "tt0131613",
+      "type": "series",
+      "name": "Teenage Mutant Ninja Turtles",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/20/50244.jpg",
+      "releaseInfo": "1987-1996",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/4159/teenage-mutant-ninja-turtles"
+        }
+      ]
+    },
+    {
+      "id": "tt0088500",
+      "type": "series",
+      "name": "Count Duckula (Conte Dacula)",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/33/83062.jpg",
+      "releaseInfo": "1988-1993",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/9486/count-duckula"
+        }
+      ]
+    },
+    {
+      "id": "tt0284735",
+      "type": "series",
+      "name": "Once Upon a Time... Life (Siamo fatti così)",
+      "posterShape": "poster",
+      "poster": "https://images.metahub.space/poster/medium/tt0284735/img",
+      "releaseInfo": "1987"
+    }
+  ]
+}

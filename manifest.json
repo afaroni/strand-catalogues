@@ -1,13 +1,14 @@
 {
   "id": "org.familycatalogues.prototype",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "name": "Family Catalogue Lab",
-  "description": "Metadata-only experimental catalogues. TV data via TVmaze (CC BY-SA).",
+  "description": "Metadata-only family franchises, curated retro TV, and live TV discovery. TVmaze (CC BY-SA), Wikidata (CC0).",
   "resources": [
     "catalog"
   ],
   "types": [
-    "series"
+    "series",
+    "movie"
   ],
   "idPrefixes": [
     "tt"
@@ -22,6 +23,51 @@
       "type": "series",
       "id": "ben10",
       "name": "Ben 10 Series"
+    },
+    {
+      "type": "series",
+      "id": "dragon-ball-series",
+      "name": "Dragon Ball Series"
+    },
+    {
+      "type": "movie",
+      "id": "ben10-movies",
+      "name": "Ben 10 Movies & Specials"
+    },
+    {
+      "type": "movie",
+      "id": "spongebob-movies",
+      "name": "SpongeBob Movies"
+    },
+    {
+      "type": "movie",
+      "id": "dragon-ball-movies",
+      "name": "Dragon Ball Movies & Specials"
+    },
+    {
+      "type": "series",
+      "id": "retro-japan-80s",
+      "name": "Italian TV Memories: Anime 80s"
+    },
+    {
+      "type": "series",
+      "id": "retro-japan-90s",
+      "name": "Italian TV Memories: Anime 90s"
+    },
+    {
+      "type": "series",
+      "id": "retro-west-80s",
+      "name": "Italian TV Memories: Cartoons 80s"
+    },
+    {
+      "type": "series",
+      "id": "retro-west-90s",
+      "name": "Italian TV Memories: Cartoons 90s"
+    },
+    {
+      "type": "series",
+      "id": "family-coming-episodes",
+      "name": "Family TV: Episodes Coming Soon"
     }
   ]
 }

@@ -1,0 +1,125 @@
+{
+  "metas": [
+    {
+      "id": "tt0108911",
+      "type": "series",
+      "name": "Sailor Moon",
+      "posterShape": "poster",
+      "poster": "https://images.metahub.space/poster/medium/tt0108911/img",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "tt0168366",
+      "type": "series",
+      "name": "Pokémon",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/630/1576025.jpg",
+      "releaseInfo": "1997-2023",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/590/pokemon"
+        }
+      ]
+    },
+    {
+      "id": "tt0211145",
+      "type": "series",
+      "name": "Digimon Adventure",
+      "posterShape": "poster",
+      "poster": "https://images.metahub.space/poster/medium/tt0211145/img",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "tt0965547",
+      "type": "series",
+      "name": "Slam Dunk",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/20/50928.jpg",
+      "releaseInfo": "1993-1996",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/4254/slam-dunk"
+        }
+      ]
+    },
+    {
+      "id": "tt0131179",
+      "type": "series",
+      "name": "Detective Conan",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1616242.jpg",
+      "releaseInfo": "1996-",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/5429/detective-conan"
+        }
+      ]
+    },
+    {
+      "id": "tt0221735",
+      "type": "series",
+      "name": "Cardcaptor Sakura",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/28/70118.jpg",
+      "releaseInfo": "1998-2000",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/7608/cardcaptor-sakura"
+        }
+      ]
+    },
+    {
+      "id": "tt0112057",
+      "type": "series",
+      "name": "Magic Knight Rayearth",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/103/259398.jpg",
+      "releaseInfo": "1994-1995",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/26374/magic-knight-rayearth"
+        }
+      ]
+    },
+    {
+      "id": "tt0121220",
+      "type": "series",
+      "name": "Dragon Ball Z",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/11/29190.jpg",
+      "releaseInfo": "1989-1996",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/2103/dragon-ball-z"
+        }
+      ]
+    },
+    {
+      "id": "tt0139774",
+      "type": "series",
+      "name": "Dragon Ball GT",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/412/1030119.jpg",
+      "releaseInfo": "1996-1997",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/2104/dragon-ball-gt"
+        }
+      ]
+    }
+  ]
+}

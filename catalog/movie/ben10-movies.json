@@ -1,0 +1,44 @@
+{
+  "metas": [
+    {
+      "id": "tt1146431",
+      "type": "movie",
+      "name": "Ben 10: Secret of the Omnitrix",
+      "posterShape": "poster",
+      "poster": "https://images.metahub.space/poster/medium/tt1146431/img",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt1037011",
+      "type": "movie",
+      "name": "Ben 10: Race Against Time",
+      "posterShape": "poster",
+      "poster": "https://images.metahub.space/poster/medium/tt1037011/img",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt1327701",
+      "type": "movie",
+      "name": "Ben 10: Alien Swarm",
+      "posterShape": "poster",
+      "poster": "https://images.metahub.space/poster/medium/tt1327701/img",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt2290147",
+      "type": "movie",
+      "name": "Ben 10: Destroy All Aliens",
+      "posterShape": "poster",
+      "poster": "https://images.metahub.space/poster/medium/tt2290147/img",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt13186528",
+      "type": "movie",
+      "name": "Ben 10 vs. the Universe: The Movie",
+      "posterShape": "poster",
+      "poster": "https://images.metahub.space/poster/medium/tt13186528/img",
+      "releaseInfo": "2020"
+    }
+  ]
+}

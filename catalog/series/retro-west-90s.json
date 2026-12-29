@@ -1,0 +1,64 @@
+{
+  "metas": [
+    {
+      "id": "tt0105941",
+      "type": "series",
+      "name": "Animaniacs",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/25/64454.jpg",
+      "releaseInfo": "1993-1998",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/6806/animaniacs"
+        }
+      ]
+    },
+    {
+      "id": "tt0101076",
+      "type": "series",
+      "name": "Darkwing Duck",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/22/55234.jpg",
+      "releaseInfo": "1991-1992",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/5309/darkwing-duck"
+        }
+      ]
+    },
+    {
+      "id": "tt0179552",
+      "type": "series",
+      "name": "The Adventures of Tintin",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/6/16996.jpg",
+      "releaseInfo": "1992-1993",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/1055/the-adventures-of-tintin"
+        }
+      ]
+    },
+    {
+      "id": "tt0108783",
+      "type": "series",
+      "name": "Gargoyles",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/11/27638.jpg",
+      "releaseInfo": "1994-1997",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/1898/gargoyles"
+        }
+      ]
+    }
+  ]
+}

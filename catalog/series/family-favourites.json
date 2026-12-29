@@ -4,8 +4,8 @@
       "id": "tt7678620",
       "type": "series",
       "name": "Bluey",
-      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/512/1281879.jpg",
       "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/512/1281879.jpg",
       "releaseInfo": "2018-",
       "links": [
         {
@@ -19,8 +19,8 @@
       "id": "tt10862280",
       "type": "series",
       "name": "Spidey and His Amazing Friends",
-      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/513/1283968.jpg",
       "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/513/1283968.jpg",
       "releaseInfo": "2021-",
       "links": [
         {
@@ -34,8 +34,8 @@
       "id": "tt19872934",
       "type": "series",
       "name": "SuperKitties",
-      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1648364.jpg",
       "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1648364.jpg",
       "releaseInfo": "2023-",
       "links": [
         {
@@ -49,8 +49,8 @@
       "id": "tt5797440",
       "type": "series",
       "name": "Ghostforce",
-      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/368/920535.jpg",
       "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/368/920535.jpg",
       "releaseInfo": "2021-2022",
       "links": [
         {
@@ -72,6 +72,96 @@
           "name": "TVmaze",
           "category": "Source",
           "url": "https://www.tvmaze.com/shows/34979/waffle-the-wonder-dog"
+        }
+      ]
+    },
+    {
+      "id": "tt31777630",
+      "type": "series",
+      "name": "Bro's in Control",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/595/1488713.jpg",
+      "releaseInfo": "2022-",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/64343/bros-in-control"
+        }
+      ]
+    },
+    {
+      "id": "tt0206512",
+      "type": "series",
+      "name": "SpongeBob SquarePants",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/594/1486607.jpg",
+      "releaseInfo": "1999-",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/713/spongebob-squarepants"
+        }
+      ]
+    },
+    {
+      "id": "tt12915960",
+      "type": "series",
+      "name": "The Patrick Star Show",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/338/845261.jpg",
+      "releaseInfo": "2021-",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/53905/the-patrick-star-show"
+        }
+      ]
+    },
+    {
+      "id": "tt10436284",
+      "type": "series",
+      "name": "Kamp Koral: SpongeBob's Under Years",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/401/1002521.jpg",
+      "releaseInfo": "2021-2024",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/42437/kamp-koral-spongebobs-under-years"
+        }
+      ]
+    },
+    {
+      "id": "tt0760437",
+      "type": "series",
+      "name": "Ben 10",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/6/16288.jpg",
+      "releaseInfo": "2005-2008",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/951/ben-10"
+        }
+      ]
+    },
+    {
+      "id": "tt0088509",
+      "type": "series",
+      "name": "Dragon Ball",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/436/1091415.jpg",
+      "releaseInfo": "1986-1989",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/2102/dragon-ball"
         }
       ]
     }
