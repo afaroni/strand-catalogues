@@ -6,12 +6,12 @@
       "name": "Bluey",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/512/1281879.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2018",
+      "releaseInfo": "2018-",
       "links": [
         {
           "name": "TVmaze",
           "category": "Source",
-          "url": "https://www.tvmaze.com/shows/41821"
+          "url": "https://www.tvmaze.com/shows/41821/bluey"
         }
       ]
     },
@@ -21,12 +21,12 @@
       "name": "Spidey and His Amazing Friends",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/513/1283968.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2021",
+      "releaseInfo": "2021-",
       "links": [
         {
           "name": "TVmaze",
           "category": "Source",
-          "url": "https://www.tvmaze.com/shows/43708"
+          "url": "https://www.tvmaze.com/shows/43708/spidey-and-his-amazing-friends"
         }
       ]
     },
@@ -34,14 +34,14 @@
       "id": "tt19872934",
       "type": "series",
       "name": "SuperKitties",
-      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/435/1089109.jpg",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1648364.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2023",
+      "releaseInfo": "2023-",
       "links": [
         {
           "name": "TVmaze",
           "category": "Source",
-          "url": "https://www.tvmaze.com/shows/65771"
+          "url": "https://www.tvmaze.com/shows/65771/superkitties"
         }
       ]
     },
@@ -51,12 +51,12 @@
       "name": "Ghostforce",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/368/920535.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2021",
+      "releaseInfo": "2021-2022",
       "links": [
         {
           "name": "TVmaze",
           "category": "Source",
-          "url": "https://www.tvmaze.com/shows/58277"
+          "url": "https://www.tvmaze.com/shows/58277/ghostforce"
         }
       ]
     },
@@ -66,12 +66,12 @@
       "name": "Waffle the Wonder Dog",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/177/444054.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2018",
+      "releaseInfo": "2018-2020",
       "links": [
         {
           "name": "TVmaze",
           "category": "Source",
-          "url": "https://www.tvmaze.com/shows/34979"
+          "url": "https://www.tvmaze.com/shows/34979/waffle-the-wonder-dog"
         }
       ]
     }

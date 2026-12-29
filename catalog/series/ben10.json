@@ -4,41 +4,76 @@
       "id": "tt0760437",
       "type": "series",
       "name": "Ben 10",
-      "poster": "https://images.metahub.space/poster/medium/tt0760437/img",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/6/16288.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2005"
+      "releaseInfo": "2005-2008",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/951/ben-10"
+        }
+      ]
     },
     {
       "id": "tt1192169",
       "type": "series",
       "name": "Ben 10: Alien Force",
-      "poster": "https://images.metahub.space/poster/medium/tt1192169/img",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/7/18463.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008-2010",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/1301/ben-10-alien-force"
+        }
+      ]
     },
     {
       "id": "tt1622696",
       "type": "series",
       "name": "Ben 10: Ultimate Alien",
-      "poster": "https://images.metahub.space/poster/medium/tt1622696/img",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/7/18277.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2010"
+      "releaseInfo": "2010-2012",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/1263/ben-10-ultimate-alien"
+        }
+      ]
     },
     {
       "id": "tt2293002",
       "type": "series",
       "name": "Ben 10: Omniverse",
-      "poster": "https://images.metahub.space/poster/medium/tt2293002/img",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/7/18280.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012-2014",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/1264/ben-10-omniverse"
+        }
+      ]
     },
     {
       "id": "tt6148376",
       "type": "series",
       "name": "Ben 10",
-      "poster": "https://images.metahub.space/poster/medium/tt6148376/img",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/80/201155.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016-2021",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/22084/ben-10"
+        }
+      ]
     }
   ]
 }
