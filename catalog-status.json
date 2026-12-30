@@ -1,6 +1,6 @@
 {
   "version": "0.2.0",
-  "last_success_utc": "2026-12-29T22:38:38.162246+00:00",
+  "last_success_utc": "2026-12-30T12:57:27.223859+00:00",
   "mode": "live TVmaze",
   "counts": {
     "family-favourites": 11,
@@ -16,7 +16,7 @@
     "family-coming-episodes": 7
   },
   "discovery_status": "live",
-  "movie_discovery_status": "Wikidata franchise links checked",
+  "movie_discovery_status": "Wikidata unavailable; verified seeds and prior additions retained: HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)",
   "sources": [
     "https://www.tvmaze.com/api",
     "https://query.wikidata.org/"
