@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt4371588",
-      "type": "series",
-      "name": "A Toast to...",
-      "posterShape": "poster",
-      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/437/1093887.jpg",
-      "releaseInfo": "2014-",
-      "links": [
-        {
-          "name": "TVmaze",
-          "category": "Source",
-          "url": "https://www.tvmaze.com/shows/23457/a-toast-to"
-        }
-      ]
-    },
-    {
       "id": "tt0058796",
       "type": "series",
       "name": "Days of Our Lives",
