@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0058796",
-      "type": "series",
-      "name": "Days of Our Lives",
-      "posterShape": "poster",
-      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/598/1496284.jpg",
-      "releaseInfo": "1965-",
-      "links": [
-        {
-          "name": "TVmaze",
-          "category": "Source",
-          "url": "https://www.tvmaze.com/shows/812/days-of-our-lives"
-        }
-      ]
-    },
-    {
       "id": "tt32125269",
       "type": "series",
       "name": "Beyond the Gates",
@@ -27,6 +12,21 @@
           "name": "TVmaze",
           "category": "Source",
           "url": "https://www.tvmaze.com/shows/75194/beyond-the-gates"
+        }
+      ]
+    },
+    {
+      "id": "tt0058796",
+      "type": "series",
+      "name": "Days of Our Lives",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/598/1496284.jpg",
+      "releaseInfo": "1965-",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/812/days-of-our-lives"
         }
       ]
     },
@@ -102,6 +102,21 @@
           "name": "TVmaze",
           "category": "Source",
           "url": "https://www.tvmaze.com/shows/55919/klassen"
+        }
+      ]
+    },
+    {
+      "id": "tt28689687",
+      "type": "series",
+      "name": "Mickey Mouse Clubhouse+",
+      "posterShape": "poster",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/642/1606282.jpg",
+      "releaseInfo": "2025-",
+      "links": [
+        {
+          "name": "TVmaze",
+          "category": "Source",
+          "url": "https://www.tvmaze.com/shows/70698/mickey-mouse-clubhouse"
         }
       ]
     }

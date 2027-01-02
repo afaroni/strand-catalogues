@@ -1,6 +1,6 @@
 {
   "version": "0.2.0",
-  "last_success_utc": "2027-01-01T13:46:59.086036+00:00",
+  "last_success_utc": "2027-01-02T12:24:14.773418+00:00",
   "mode": "live TVmaze",
   "counts": {
     "family-favourites": 11,
@@ -13,7 +13,7 @@
     "retro-japan-90s": 9,
     "retro-west-80s": 5,
     "retro-west-90s": 4,
-    "family-coming-episodes": 7
+    "family-coming-episodes": 8
   },
   "discovery_status": "live",
   "movie_discovery_status": "Wikidata franchise links checked",
